@@ -15,7 +15,8 @@ Mov-cli comes packaged with a CLI interface that you can interface with via the 
 ```sh
 mov-cli spider man no way home
 ```
-#### Output:
+**Output:**
+
 <img src="https://github.com/mov-cli/mov-cli/assets/66202304/86189cab-b246-405e-a266-6c624bee2d36">
 
 Wanna use a different provider check out the [provider section]() below.

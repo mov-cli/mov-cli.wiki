@@ -10,11 +10,25 @@
 > [!NOTE]
 > This wiki is a work in progress.
 
+## Installation ⬇️
+mov-cli can be installed on every system that has python 3.8 and up.
+
+### Windows
+```sh
+pip install mov-cli
+```
+
+### Linux, Android, MacOS and iOS
+```sh
+pip3 install mov-cli
+```
+
 ## Usage 🖱️
-Mov-cli comes packaged with a CLI interface that you can interface with via the `mov-cli` command in your terminal. Running the command below will search for `no way home` on the `sflix` provider by default.
+mov-cli comes packaged with a CLI interface that you can interface with via the `mov-cli` command in your terminal. Running the command below will search for `spider man no way home` on the `sflix` provider by default.
 ```sh
 mov-cli spider man no way home
 ```
+
 **Output:**
 
 <img src="https://github.com/mov-cli/mov-cli/assets/66202304/86189cab-b246-405e-a266-6c624bee2d36">

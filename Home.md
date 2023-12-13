@@ -11,7 +11,7 @@
 > This wiki is a work in progress.
 
 ## Installation and Usage
-Visit the [readme](https://github.com/mov-cli/mov-cli).
+Visit the [readme](https://github.com/mov-cli/mov-cli/tree/v4?tab=readme-ov-file#installation-%EF%B8%8F).
 
 <br>
 

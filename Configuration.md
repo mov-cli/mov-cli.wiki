@@ -1,14 +1,11 @@
 <div align="center">
 
-  <img src="https://github.com/mov-cli/mov-cli/assets/132799819/a23bec13-881d-41b9-b596-b31c6698b89e" alt="Logo" width="200">
+  <img width="800px" src="https://github.com/mov-cli/mov-cli/assets/66202304/7aef4d7c-d209-4bc9-ab06-70654c58d638">
 
 </div>
 
-> [!NOTE]
-> This wiki is a work in progress.
-
 ## Introduction
-For persistent configuration, we use a toml file located at the following locations:
+For persistent configuration, we have a ``config.toml`` file located at the following locations:
 
 > [!Note]
 > Let us know if these paths are incorrect and if we should change them.
@@ -28,3 +25,10 @@ Although you actually don't need to know this to access it. We have a command fo
 mov-cli -e
 ```
 > or ``mov-cli --edit``
+
+## Version
+As the config file might change in the future we added a ``version`` key in the case we perform large breaking changes.
+```toml
+[mov-cli]
+version = 1
+```

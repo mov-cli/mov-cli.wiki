@@ -26,7 +26,11 @@ mov-cli -e
 ```
 > or ``mov-cli --edit``
 
-## Version
+<br>
+
+## TOML Keys & CLI Options
+
+### Version
 As the config file might change in the future we added a ``version`` key in the case we perform large breaking changes.
 ```toml
 [mov-cli]

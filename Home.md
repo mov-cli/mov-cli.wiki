@@ -43,7 +43,7 @@ mov-cli abc --scraper {namespace}.{scraper}
 > ```sh
 > mov-cli abc --scraper nas.plex
 > ```
-> **Cool shortcut:** If the namespace of a plugin has the same name as a scraper inside it, instead of ``{namespace}.{scraper}`` you can just do {namespace}, in our case ``mov-cli abc --scraper nas``.
+> **Cool shortcut:** If the namespace of a plugin has the same name as a scraper inside it, instead of ``{namespace}.{scraper}`` you can just do ``{namespace}``, in our case ``mov-cli abc --scraper nas``.
 > 
 > 
 

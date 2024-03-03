@@ -10,8 +10,42 @@
 > [!NOTE]
 > This wiki is a work in progress.
 
-## Installation and Usage
-Visit the [readme](https://github.com/mov-cli/mov-cli/tree/v4?tab=readme-ov-file#installation-%EF%B8%8F).
+## Installation 🛠️
+For mov-cli installation instructions visit the [readme](https://github.com/mov-cli/mov-cli/tree/v4?tab=readme-ov-file#installation-%EF%B8%8F) first then you may head back here.
+
+### Plugins
+Here's the steps to installing a plugin into mov-cli.
+
+> [!Warning]
+> This is just an example. These exact commands won't actually work, "{package_name}" is not an actual package.
+
+1. Install the python package with pip.
+```sh
+pip install {package_name}
+```
+2. Then add the plugin to your mov-cli config.
+```sh
+mov-cli -e
+```
+```toml
+[mov-cli.plugins]
+test = "mov-cli-test"
+namespace = "package_name" # this is our plugin here
+```
+> *"namespace" can be named anything, you will just need to remember that name for when you invoke the scraper.*
+
+3. The scraper in that plugin can now be invoked like so.
+```sh
+mov-cli abc --scraper {namespace}.{scraper}
+```
+
+> Like if you had a plugin assigned to the namespace ``nas`` and that plugin has a scraper called ``plex`` you would do:
+> ```sh
+> mov-cli abc --scraper nas.plex
+> ```
+> **Cool shortcut:** If the namespace of a plugin has the same name as a scraper inside it, instead of ``{namespace}.{scraper}`` you can just do {namespace}, in our case ``mov-cli abc --scraper nas``.
+> 
+> 
 
 <br>
 

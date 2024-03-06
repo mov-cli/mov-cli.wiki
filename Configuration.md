@@ -29,6 +29,8 @@ mov-cli -e
 <br>
 
 ## TOML Keys & CLI Options
+> [!NOTE]
+> CLI options will take priority over the toml config.
 
 ### Version
 As the config file might change in the future we added a ``version`` key in the case we perform large breaking changes.

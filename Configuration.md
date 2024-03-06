@@ -59,3 +59,20 @@ player = "mpv"
 > ```
 > mov-cli -p vlc chuunibyou demo take on me
 > ```
+
+### Debug
+With the ``debug`` key set to true mov-cli will log a lot more details to the console. This is very useful when reporting bugs.
+
+> Default: ``false``
+> 
+> Options: "true", "false"
+
+```toml
+[mov-cli]
+debug = false
+```
+
+> CLI Options:
+> ```
+> mov-cli naruto --debug
+> ```

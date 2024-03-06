@@ -36,3 +36,24 @@ As the config file might change in the future we added a ``version`` key in the 
 [mov-cli]
 version = 1
 ```
+
+### Player
+This is where you can specify to mov-cli which player it should stream media to. Custom players are now supported, so you can set any player under the ``player`` key and it will be called like so: ``{player} {url}``. The **default player is ``mpv``** although there's **first-party** support for vlc too.
+
+> Default: ``mpv``
+> 
+> Options: **Anything**
+
+```toml
+[mov-cli]
+player = "mpv"
+```
+
+> CLI Options:
+> ```
+> mov-cli chuunibyou demo take on me --player vlc
+> ```
+> ***or***
+> ```
+> mov-cli -p vlc chuunibyou demo take on me
+> ```

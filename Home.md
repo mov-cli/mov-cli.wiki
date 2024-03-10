@@ -38,15 +38,29 @@ namespace = "package_name" # this is our plugin here
 ```sh
 mov-cli abc --scraper {namespace}.{scraper}
 ```
+**or**
+```sh
+mov-cli -s {namespace}.{scraper} abc
+```
 
-> Like if you had a plugin assigned to the namespace ``nas`` and that plugin has a scraper called ``plex`` you would do:
-> ```sh
-> mov-cli abc --scraper nas.plex
-> ```
-> **Cool shortcut:** If the namespace of a plugin has the same name as a scraper inside it, instead of ``{namespace}.{scraper}`` you can just do ``{namespace}``, in our case ``mov-cli abc --scraper nas``.
-> 
-> 
+#### Example:
+> [!NOTE]
+> Bear in mind this is just an example and the "mov-cli-nas" plugin is not really a reality (at least not yet) so this this is all just a concept.
 
-<br>
+Let's say this was our config:
+```toml
+[mov-cli.plugins]
+test = "mov-cli-test"
+youtube = "mov-cli-youtube"
+nas = "mov-cli-nas" # The plugin in question.
+```
+and we would like to scrape media from our home server running **plex**.
 
-Wanna use a different provider check out the [provider section]() below.
+Granted the "mov-cli-nas" plugin is installed and in our config, this is how we would invoke it:
+```sh
+mov-cli -s nas.plex abc
+```
+**However** if the "plex" scraper is set as default in the plugin just "nas" will do:
+```sh
+mov-cli -s nas abc
+```

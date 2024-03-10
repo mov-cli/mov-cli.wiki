@@ -43,7 +43,7 @@ mov-cli abc --scraper {namespace}.{scraper}
 mov-cli -s {namespace}.{scraper} abc
 ```
 
-#### Example:
+#### Example (Plugins)
 > [!NOTE]
 > Bear in mind this is just an example and the "mov-cli-nas" plugin is not really a reality (at least not yet) so this this is all just a concept.
 

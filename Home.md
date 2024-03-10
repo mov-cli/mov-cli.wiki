@@ -13,7 +13,7 @@
 ## Installation 🛠️
 For mov-cli installation instructions visit the [readme](https://github.com/mov-cli/mov-cli/tree/v4?tab=readme-ov-file#installation-%EF%B8%8F) first then you may head back here.
 
-### Plugins
+### Plugins 📦
 Here's the steps to installing a plugin into mov-cli.
 
 > [!Warning]

@@ -45,7 +45,7 @@ mov-cli -s {namespace}.{scraper} abc
 
 #### Example (Plugins)
 > [!NOTE]
-> Bear in mind this is just an example and the "mov-cli-nas" plugin is not really a reality (at least not yet) so this this is all just a concept.
+> Bear in mind this is just an example and the "mov-cli-nas" plugin is not really a reality (at least not yet) so this is all just a concept.
 
 Let's say this was our config:
 ```toml

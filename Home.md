@@ -42,6 +42,14 @@ mov-cli abc --scraper {namespace}.{scraper}
 ```sh
 mov-cli -s {namespace}.{scraper} abc
 ```
+**or** (using the config)
+```toml
+[mov-cli.scrapers]
+default = "{namespace}.{scraper}"
+```
+```sh
+mov-cli abc
+```
 
 #### Example (Plugins)
 > [!NOTE]

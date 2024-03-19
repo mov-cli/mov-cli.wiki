@@ -4,7 +4,7 @@ Add Android instruction.
 
 # iOS
 
-To begin, install [iSH](https://apps.apple.com/us/app/ish-shell/id1436902243) onto your iPhone.
+To begin, install [iSH](https://apps.apple.com/us/app/ish-shell/id1436902243) and [VLC](https://apps.apple.com/us/app/vlc-media-player/id650377962) onto your iPhone.
 
 Once iSH is installed, open the app and enter the following commands:
 

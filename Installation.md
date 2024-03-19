@@ -1,5 +1,5 @@
 # Linux 🐧
-Installing mov-cli v4 on Linux is quite simple but not as straightforward at the moment as every distro is different and we currently do not offer distro packages. I'm going to assume you know a bit about your system or particular distro.
+Installing mov-cli v4 on Linux is quite simple but not as straightforward at the moment on all distros and we currently do not offer distro packages. I'm going to assume you know a bit about your system or particular distro.
 
 You may notice that the command below will give you an error like ``error: externally-managed-environment`` or if you don't even have pip installed: ``pip: command not found``.
 ```

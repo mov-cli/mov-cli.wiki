@@ -21,6 +21,9 @@ However when you install plugins you must install them with your chosen tool in 
 pipx inject mov-cli mov-cli-test
 ```
 
+> [!NOTE]
+> Also on a tool like pipx remember to use ``pipx upgrade <package> --include-injected`` when updating mov-cli so it also updates your plugins. ✨
+
 Then that's all, have a nice day. 🌈
 
 # Android (via [Termux](https://termux.dev/en/)) 🤖

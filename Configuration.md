@@ -4,7 +4,7 @@
 
 </div>
 
-## Introduction
+# Introduction
 For persistent configuration, we have a ``config.toml`` file located at the following locations:
 
 > [!Note]
@@ -28,23 +28,23 @@ mov-cli -e
 
 <br>
 
-## TOML Keys & CLI Options
+# TOML Keys & CLI Options
 > [!NOTE]
 > CLI options will take priority over the toml config.
 
-### Version
+## Version
 As the config file might change in the future we added a ``version`` key in the case we perform large breaking changes.
 ```toml
 [mov-cli]
 version = 1
 ```
 
-### Player
+## Player
 This is where you can specify to mov-cli which player it should stream media to. Custom players are now supported, so you can set any player under the ``player`` key and it will be called like so: ``{player} {url}``. The **default player is ``mpv``** although there's **first-party** support for vlc too.
 
-> Default: ``mpv``
-> 
-> Options: **Anything**
+| Default | Options |
+|----------|----------|
+| ``mpv`` | **Anything** |
 
 ```toml
 [mov-cli]
@@ -60,12 +60,12 @@ player = "mpv"
 > mov-cli -p vlc chuunibyou demo take on me
 > ```
 
-### Debug
+## Debug
 With the ``debug`` key set to true mov-cli will log a lot more details to the console. This is very useful when reporting bugs.
 
-> Default: ``false``
-> 
-> Options: "true", "false"
+| Default | Options |
+|----------|----------|
+| ``false`` | "true", "false" |
 
 ```toml
 [mov-cli]
@@ -76,3 +76,31 @@ debug = false
 > ```
 > mov-cli naruto --debug
 > ```
+
+## Parser
+Force set's the parser [beautifulsoup](https://pypi.org/project/beautifulsoup4/) should use. Defaults to `lxml` if it's available as it's faster, overwise it defaults to `html`.
+
+| Default | Options |
+|----------|----------|
+| ``lxml`` | "lxml", "html" |
+
+```toml
+[mov-cli]
+parser = "lxml"
+```
+
+## Editor
+Specifies to mov-cli the editor the config file should be opened in with ``mov-cli -e`` / ``mov-cli --edit``. Defaults to the platform specific editor.
+
+| OS | Default Editor |
+|----------|----------|
+| iOS | ``nano`` |
+| Linux | ``vi`` |
+| Android | ``nano`` |
+| Windows | ``notepad.exe`` |
+| MacOS | ``nano`` |
+
+```toml
+[mov-cli]
+editor = "nano"
+```

@@ -28,7 +28,23 @@ Then that's all, have a nice day. 🌈
 
 # Android (via [Termux](https://termux.dev/en/)) 🤖
 
-Add Android instruction.
+To begin, install [Termux](https://termux.dev/en/) and [mpv](https://play.google.com/store/apps/details?id=is.xyz.mpv) onto your Phone.
+
+Once Termux is installed, open the app and enter the following commands:
+
+```
+pkg up && pkg rei libexpat
+
+pkg install python fzf
+```
+
+Once these commands have executed, you can install mov-cli by running:
+
+```
+pip3 install mov-cli
+```
+
+This may or may not work.
 
 # iOS (via [iSH Shell](https://ish.app/)) 🍎
 

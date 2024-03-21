@@ -4,9 +4,6 @@
 
 </div>
 
-> [!WARNING]
-> This wiki is **NOT** for `v3`, this is for the new **`v4`** of mov-cli.
-
 > [!NOTE]
 > This wiki is a work in progress.
 

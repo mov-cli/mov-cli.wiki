@@ -57,3 +57,6 @@ mov-cli -s nas.plex abc
 ```sh
 mov-cli -s nas abc
 ```
+
+# How to create a Plugin. 🌠
+*coming soon :tm:*

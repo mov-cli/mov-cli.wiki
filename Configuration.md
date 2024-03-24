@@ -94,8 +94,8 @@ Specifies to mov-cli the editor the config file should be opened in with ``mov-c
 
 | OS | Default Editor |
 |----------|----------|
-| iOS | ``nano`` |
-| Linux | ``vi`` |
+| iOS | ``vi`` |
+| Linux | ``nano`` |
 | Android | ``nano`` |
 | Windows | ``notepad.exe`` |
 | MacOS | ``nano`` |

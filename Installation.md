@@ -1,4 +1,4 @@
-# Linux 🐧
+# 🐧 Linux
 Installing mov-cli v4 on Linux is quite simple but not as straightforward at the moment on all distros and we currently do not offer distro packages. I'm going to assume you know a bit about your system or particular distro.
 
 You may notice that the command below will give you an error like ``error: externally-managed-environment`` or if you don't even have pip installed: ``pip: command not found``.
@@ -26,7 +26,7 @@ pipx inject mov-cli mov-cli-test
 
 Then that's all, have a nice day. 🌈
 
-# Android (via [Termux](https://termux.dev/en/)) 🤖
+# 🤖 Android (via [Termux](https://termux.dev/en/))
 
 To begin, install [Termux](https://termux.dev/en/) and [mpv](https://play.google.com/store/apps/details?id=is.xyz.mpv) onto your Phone.
 
@@ -46,7 +46,7 @@ pip3 install mov-cli
 
 This may or may not work.
 
-# iOS (via [iSH Shell](https://ish.app/)) 🍎
+# 🍎 iOS (via [iSH Shell](https://ish.app/))
 
 To begin, install [iSH](https://apps.apple.com/us/app/ish-shell/id1436902243) and [VLC](https://apps.apple.com/us/app/vlc-media-player/id650377962) onto your iPhone.
 

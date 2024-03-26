@@ -1,14 +1,15 @@
-# How to install Plugins 🛠️
-Here's the steps to installing a plugin into mov-cli.
+# 🛠️ How to install Plugins
+> [!NOTE]
+> This is just an example. These exact commands won't actually work, "{package_name}" is not an actual package and "{query}" refers to your search query.
 
-> [!Warning]
-> This is just an example. These exact commands won't actually work, "{package_name}" is not an actual package.
+1. Find a plugin.
+You can find **third-party** plugins over here: https://github.com/topics/mov-cli-plugin
 
-1. Install the python package with pip.
+2. Install it's python package with pip.
 ```sh
 pip install {package_name}
 ```
-2. Then add the plugin to your mov-cli config.
+3. Then add the plugin to your mov-cli config.
 ```sh
 mov-cli -e
 ```
@@ -19,13 +20,13 @@ namespace = "package_name" # this is our plugin here
 ```
 > *"namespace" can be named anything, you will just need to remember that name for when you invoke the scraper.*
 
-3. The scraper in that plugin can now be invoked like so.
+4. Now you can invoke it's scraper like so.
 ```sh
-mov-cli abc --scraper {namespace}.{scraper}
+mov-cli {query} --scraper {namespace}.{scraper}
 ```
 **or**
 ```sh
-mov-cli -s {namespace}.{scraper} abc
+mov-cli -s {namespace}.{scraper} {query}
 ```
 **or** (using the config)
 ```toml
@@ -33,7 +34,7 @@ mov-cli -s {namespace}.{scraper} abc
 default = "{namespace}.{scraper}"
 ```
 ```sh
-mov-cli abc
+mov-cli {query}
 ```
 
 #### Example (Plugins)
@@ -58,7 +59,7 @@ mov-cli -s nas.plex abc
 mov-cli -s nas abc
 ```
 
-# How to create a Plugin. 🌠
+# 🌠 How to create a Plugin.
 *coming soon :tm:*
 
 # Custom Scraper Arguments

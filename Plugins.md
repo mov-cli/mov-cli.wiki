@@ -60,3 +60,17 @@ mov-cli -s nas abc
 
 # How to create a Plugin. 🌠
 *coming soon :tm:*
+
+# Custom Scraper Arguments
+Since v4.2 we added a feature that allows the passing of arguments directly to the scraper. Like example let's say I want to stream the song "82 99 F.M" from "macross 82-99" on youtube, but I want audio only; thanks to scraper args we can actually tell the scraper that we would like to scrape the audio stream instead of the video stream like so:
+```sh
+mov-cli -c 1 -s youtube 82 99 F.M macross 82-99 -- --audio
+```
+
+``--`` is the magic here, ``--`` tells the cli that the arguments after it should be passed directly to the scraper. You can take advantage of this in the `Scraper.scrape()` method like so:
+```python
+def scrape(self, metadata: Metadata, episode: Optional[utils.EpisodeSelector] = None, **kwargs: Dict[str, bool]) -> Series | Movie:
+    audio_only: bool = kwargs.get("audio", False)
+
+    print(f"Audio mode is '{audio_only}'!")
+```

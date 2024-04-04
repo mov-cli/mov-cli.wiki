@@ -9,17 +9,36 @@ pip install mov-cli -U
 This is because many major Linux distros have switched to [disabling pip](https://packaging.python.org/en/latest/specifications/externally-managed-environments/#externally-managed-environments) following [PEP 668](https://peps.python.org/pep-0668/) to save you from breaking your system. *(simply put)*
 
 ### How to fix?
-To fix this it's recommended to install a tool that can manage your python packages externally a such as [pipx](https://pipx.pypa.io/stable/) or [poetry](https://python-poetry.org/).
+To fix this it's recommended to install a tool that can manage your python packages externally a such as [pipx](https://pipx.pypa.io/stable/) or [poetry](https://python-poetry.org/). We're gonna be using pipx in this tutorial.
 
-Then you'll be able to install mov-cli with that tool. 😊
+1. Install pipx from your package manager.
+
+- Arch Linux
+
+  ```sh
+  sudo pacman -S python-pipx
+  ```
+- Ubuntu / Debian
+
+  ```sh
+  sudo apt install pipx
+  ```
+- Fedora
+
+  ```sh
+  sudo dnf install pipx
+  ```
+
+2. Then you'll be able to install mov-cli with pipx.
 ```
 pipx install mov-cli
 ```
 
-However when you install plugins you must install them with your chosen tool in a specific way; like with pipx you would have to use their `inject` sub command like so:
+3. To install plugins use the `inject` sub command like so:
 ```
-pipx inject mov-cli mov-cli-test
+pipx inject mov-cli {package_name}
 ```
+> More on that over [here](https://github.com/mov-cli/mov-cli/wiki/Plugins#%EF%B8%8F-how-to-install-plugins)
 
 > [!NOTE]
 > Also on a tool like pipx remember to use ``pipx upgrade <package> --include-injected`` when updating mov-cli so it also updates your plugins. ✨

@@ -38,7 +38,7 @@ pipx install mov-cli
 ```
 pipx inject mov-cli {package_name}
 ```
-> More on that over [here](https://github.com/mov-cli/mov-cli/wiki/Plugins#%EF%B8%8F-how-to-install-plugins)
+> More on that over [here](https://github.com/mov-cli/mov-cli/wiki/Plugins#%EF%B8%8F-how-to-install-plugins).
 
 > [!NOTE]
 > Also on a tool like pipx remember to use ``pipx upgrade <package> --include-injected`` when updating mov-cli so it also updates your plugins. ✨

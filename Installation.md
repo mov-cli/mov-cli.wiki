@@ -62,7 +62,7 @@ pip install mov-cli -U
 
 3. Then [install a plugin](https://github.com/mov-cli/mov-cli/wiki/Plugins#%EF%B8%8F-how-to-install-plugins) of your choice.
 
-### Known issues and how to fix them
+### Known issues and fixes.
 
 - #### Repository is under maintenance or down.
 

@@ -30,21 +30,38 @@ Then that's all, have a nice day. 🌈
 
 To begin, install [Termux](https://termux.dev/en/) and [mpv](https://play.google.com/store/apps/details?id=is.xyz.mpv) onto your Phone.
 
-Once Termux is installed, open the app and enter the following commands:
-
-```
-pkg up && pkg rei libexpat
-
+1. Once Termux is installed, open the app and enter the following commands.
+```sh
+pkg update
 pkg install python fzf
 ```
 
-Once these commands have executed, you can install mov-cli by running:
-
+2. Install mov-cli via pip.
+```sh
+pip install mov-cli -U
 ```
-pip3 install mov-cli
-```
 
-This may or may not work.
+3. Then [install a plugin](https://github.com/mov-cli/mov-cli/wiki/Plugins#%EF%B8%8F-how-to-install-plugins) of your choice.
+
+### Known issues and how to fix them
+
+- #### Repository is under maintenance or down.
+
+  If you installed the Play Store version of Termux you may get an error similar to the one below.
+  ```
+  E: The repository 'https://dl.bintray.com/grimler/game-packages-24 games Release' does not have a Release file.
+  N: Metadata integrity can't be verified, repository is disabled now.
+  N: Possible cause: repository is under maintenance or down (wrong sources.list URL?).
+  E: The repository 'https://dl.bintray.com/grimler/science-packages-24 science Release' does not have a Release file.
+  N: Metadata integrity can't be verified, repository is disabled now.                             
+  N: Possible cause: repository is under maintenance or down (wrong sources.list URL?).
+  ```
+
+  To fix this remove these two packages:
+  ```sh
+  pkg remove game-repo science-repo
+  ```
+  Then try the install commands again.
 
 # 🍎 iOS (via [iSH Shell](https://ish.app/))
 

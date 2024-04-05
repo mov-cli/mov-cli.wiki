@@ -87,7 +87,6 @@ pip install mov-cli -U
 To begin, install [iSH](https://apps.apple.com/us/app/ish-shell/id1436902243) and [VLC](https://apps.apple.com/us/app/vlc-media-player/id650377962) onto your iPhone.
 
 1. Once iSH is installed, open the app and enter the following commands.
-
 ```
 apk update && apk upgrade
 
@@ -95,9 +94,17 @@ apk add python3 py3-pip fzf
 ```
 
 2. Install mov-cli via pip.
-
 ```
 pip3 install mov-cli
 ```
 
 3. Then [install a plugin](https://github.com/mov-cli/mov-cli/wiki/Plugins#%EF%B8%8F-how-to-install-plugins) of your choice.
+
+4. Then lastly set VLC as your default media player in the mov-cli config.
+```sh
+mov-cli -e
+```
+```toml
+[mov-cli]
+player = "vlc"
+```

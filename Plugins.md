@@ -22,13 +22,11 @@ namespace = "package_name" # this is our plugin here
 
 4. Now you can invoke it's scraper like so.
 ```sh
-mov-cli {query} --scraper {namespace}.{scraper}
-```
-**or**
-```sh
 mov-cli -s {namespace}.{scraper} {query}
 ```
-**or** (using the config)
+> **or** ``mov-cli {query} --scraper {namespace}.{scraper}``
+
+You can also set it as the default scraper in your config so you don't have to ever pass the scraper parameter.
 ```toml
 [mov-cli.scrapers]
 default = "{namespace}.{scraper}"

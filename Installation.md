@@ -56,6 +56,8 @@ To fix this it's recommended to install a tool that can manage your python packa
 ```
 pipx install mov-cli
 ```
+> [!NOTE]
+> Now **remember** because this is key. Wherever we mention pip in the wiki, **in your case** this means your **variation** of pip.
 
 4. To install plugins use the `inject` sub command like so:
 ```

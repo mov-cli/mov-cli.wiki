@@ -1,7 +1,30 @@
+> To install mov-cli on your system you require a few things, a python interpreter, a media player and the optional requirement fzf. These have been linked on the readme. The steps below will guide you step by step on installing these.
+
 # 🐧 Linux
 Installing mov-cli v4 on Linux is quite simple but not as straightforward at the moment on all distros and we currently do not offer distro packages. I'm going to assume you know a bit about your system or particular distro.
 
-You may notice that the command below will give you an error like ``error: externally-managed-environment`` or if you don't even have pip installed: ``pip: command not found``.
+1. Install the prerequisites.
+
+- Arch Linux
+
+  ```sh
+  sudo pacman -S fzf mpv
+  ```
+
+- Ubuntu / Debian
+
+  ```sh
+  sudo apt install fzf mpv 
+  ```
+- Fedora
+
+  ```sh
+  sudo dnf install fzf mpv
+  ```
+
+2. Install mov-cli.
+
+Now this is where we hit a roadblock. You may notice that the command below will give you an error like ``error: externally-managed-environment`` or if you don't even have pip installed: ``pip: command not found``.
 ```
 pip install mov-cli -U
 ```
@@ -29,12 +52,12 @@ To fix this it's recommended to install a tool that can manage your python packa
   sudo dnf install pipx
   ```
 
-2. Then you'll be able to install mov-cli with pipx.
+3. Then you'll be able to install mov-cli with pipx.
 ```
 pipx install mov-cli
 ```
 
-3. To install plugins use the `inject` sub command like so:
+4. To install plugins use the `inject` sub command like so:
 ```
 pipx inject mov-cli {package_name}
 ```

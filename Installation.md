@@ -1,5 +1,8 @@
 > To install mov-cli on your system you require a few things, a python interpreter, a media player and the optional requirement fzf. These have been linked on the readme. The steps below will guide you step by step on installing these.
 
+# 🪟 Windows
+Watch this video because I ain't writing allat: https://youtu.be/Kj6e4dBkAcQ
+
 # 🐧 Linux
 Installing mov-cli v4 on Linux is quite simple but not as straightforward at the moment on all distros and we currently do not offer distro packages. I'm going to assume you know a bit about your system or particular distro.
 

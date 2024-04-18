@@ -11,7 +11,7 @@
   - [iOS](https://github.com/mov-cli/mov-cli/wiki/Installation#-ios-via-ish-shell)
   - [Linux](https://github.com/mov-cli/mov-cli/wiki/Installation#-linux)
   - [Android](https://github.com/mov-cli/mov-cli/wiki/Installation#-android-via-termux)
-  - Windows **(wip)**
+  - [Windows](https://github.com/mov-cli/mov-cli/wiki/Installation#-windows)
   - MacOS **(wip)**
 
 # Getting Started 🔰

@@ -8,22 +8,29 @@ Installing mov-cli v4 on Linux is quite simple but not as straightforward at the
 
 1. Install the prerequisites.
 
-- Arch Linux
+<details>
+  <summary>Arch Linux</summary>
 
   ```sh
   sudo pacman -S fzf mpv
   ```
+</details>
 
-- Ubuntu / Debian
+<details>
+  <summary>Ubuntu / Debian</summary>
 
   ```sh
   sudo apt install fzf mpv 
   ```
-- Fedora
+</details>
+
+<details>
+  <summary>Fedora</summary>
 
   ```sh
   sudo dnf install fzf mpv
   ```
+</details>
 
 2. Install mov-cli.
 
@@ -39,21 +46,29 @@ To fix this it's recommended to install a tool that can manage your python packa
 
 1. Install pipx from your package manager.
 
-- Arch Linux
+<details>
+  <summary>Arch Linux</summary>
 
   ```sh
   sudo pacman -S python-pipx
   ```
-- Ubuntu / Debian
+</details>
+
+<details>
+  <summary>Ubuntu / Debian</summary>
 
   ```sh
   sudo apt install pipx
   ```
-- Fedora
+</details>
+
+<details>
+  <summary>Fedora</summary>
 
   ```sh
   sudo dnf install pipx
   ```
+</details>
 
 3. Then you'll be able to install mov-cli with pipx.
 ```

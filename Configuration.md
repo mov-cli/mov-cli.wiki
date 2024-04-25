@@ -148,7 +148,7 @@ Specify a default scraper for mov-cli, simplifying its usage with a straightforw
 
 | Default | Options |
 |----------|----------|
-| `films` | **Anything** |
+| **None** | **Anything** |
 
 ```toml
 [mov-cli.scrapers]

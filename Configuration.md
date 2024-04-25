@@ -180,7 +180,7 @@ save_path = "~/Downloads"
 ## Quality
 
 Specify a preferred resolution for media. mov-cli will prioritize media streams of the specified resolution, provided the returned URL is in the m3u8 format.
-scraping operations with mov-cli
+
 > [!NOTE]
 > This setting is applicable only when the returned URL is in the m3u8 format.
 
@@ -189,4 +189,3 @@ scraping operations with mov-cli
 resolution = 720
 ```
 
-Ensure the specified resolution aligns with your preferences and device capabilities for optimal viewing experience.

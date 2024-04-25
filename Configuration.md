@@ -105,12 +105,13 @@ Specifies to mov-cli the editor the config file should be opened in with ``mov-c
 editor = "nano"
 ```
 
-## Skip update checker
-Force set's if the update checker should skip or not.
+## Skip Update Checker
+
+This section allows you to specify whether the update checker should be skipped or not.
 
 | Default | Options |
 |----------|----------|
-| ``false`` | "false", "true" |
+| `false` | "false", "true" |
 
 ```toml
 [mov-cli]
@@ -167,7 +168,7 @@ Force set custom HTTP headers for mov-cli to use. By default, mov-cli will use i
 [mov-cli.http]
 headers = { User-Agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0" }
 ```
-## Downloads Configuration
+## Downloads
 
 Specify a download location where media will be saved when using the `-d` option with mov-cli.
 

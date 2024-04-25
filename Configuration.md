@@ -155,8 +155,6 @@ Specify a default scraper for mov-cli, simplifying its usage with a straightforw
 default = "films"
 ```
 
-Choose the appropriate scraper based on your needs, ensuring compatibility with the type of data you intend to retrieve.
-
 ## HTTP
 
 Force set custom HTTP headers for mov-cli to use. By default, mov-cli will use its own predefined set of headers. However, you can override these defaults.

@@ -15,4 +15,4 @@
   - MacOS **(wip)**
 
 # Getting Started 🔰
-For basic mov-cli installation instructions visit the [readme](https://github.com/mov-cli/mov-cli/tree/v4?tab=readme-ov-file#installation-%EF%B8%8F) first then you may head to the [installation section of the wiki](https://github.com/mov-cli/mov-cli/wiki/Installation) for more details.
+For basic mov-cli installation instructions visit the [readme](https://github.com/mov-cli/mov-cli/tree/v4?tab=readme-ov-file#installation-%EF%B8%8F) first then you may head to the [installation section of the wiki](https://github.com/mov-cli/mov-cli/wiki/Installation) for a more in-depth version.

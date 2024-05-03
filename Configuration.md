@@ -42,9 +42,9 @@ version = 1
 ## Player
 This is where you can specify to mov-cli which player it should stream media to. Custom players are now supported, so you can set any player under the ``player`` key and it will be called like so: ``{player} {url}``. The **default player is ``mpv``** although there's **first-party** support for vlc too.
 
-| Default | Options |
-|----------|----------|
-| ``mpv`` | **Anything** |
+| Default | **first-party** | **third-party** |
+|----------|----------|----------|
+| ``mpv`` | "mpv", "vlc", "syncplay", "iina" | **Anything** |
 
 ```toml
 [mov-cli]

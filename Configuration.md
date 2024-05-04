@@ -40,7 +40,7 @@ version = 1
 ```
 
 ## Player
-This is where you can specify to mov-cli which player it should stream media to. Custom players are now supported, so you can set any player under the ``player`` key and it will be called like so: ``{player} {url}``. The **default player is ``mpv``** although there's **first-party** support for vlc too.
+This is where you can specify to mov-cli which player it should stream media to. Custom players are now supported, so you can set any player under the ``player`` key and it will be called like so: ``{player} {url}``. The **default player is ``mpv``** although there's **first-party** support for different players also.
 
 | Default | **First-party** | **Third-party** |
 |----------|----------|----------|
@@ -168,7 +168,7 @@ headers = { User-Agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Ge
 ```
 ## Downloads
 
-Specify a download location where media will be saved when using the `-d` option with mov-cli.
+Specify a download location where media will be saved and if [yt-dlp](https://github.com/yt-dlp/yt-dlp) should be used when using `-d` flag
 
 > [!NOTE]
 > Please use forward slashes (/) instead of backslashes (\\) in the file path.
@@ -176,7 +176,9 @@ Specify a download location where media will be saved when using the `-d` option
 ```toml
 [mov-cli.downloads]
 save_path = "~/Downloads"
+yt_dlp = true
 ```
+
 ## Quality
 
 Specify a preferred resolution for media. mov-cli will prioritize media streams of the specified resolution, provided the returned URL is in the m3u8 format.

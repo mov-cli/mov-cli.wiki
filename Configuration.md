@@ -118,7 +118,7 @@ This section allows you to specify whether the update checker should be skipped 
 skip_update_checker = false
 ```
 
-## fzf
+## Fzf
 
 This section allows you to specify whether mov-cli should utilize fzf for the media selection interface. By default, mov-cli will use fzf for the media selector if it's available. Which can be overwritten if set to `false`.
 

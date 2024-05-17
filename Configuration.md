@@ -188,7 +188,7 @@ Specify a preferred resolution for media. mov-cli will prioritize media streams 
 
 | Default | Options |
 |----------|----------|
-| `auto` | "auto", "sd", "hd", "fhd", "qhd", "2K", ... |
+| `auto` | "auto", "sd", "hd", "fhd", "qhd", "uhd", ...|
 
 ```toml
 [mov-cli]

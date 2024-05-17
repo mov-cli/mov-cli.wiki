@@ -106,7 +106,6 @@ editor = "nano"
 ```
 
 ## Skip Update Checker
-
 This section allows you to specify whether the update checker should be skipped or not.
 
 | Default | Options |
@@ -119,7 +118,6 @@ skip_update_checker = false
 ```
 
 ## Fzf
-
 This section allows you to specify whether mov-cli should utilize fzf for the media selection interface. By default, mov-cli will use fzf for the media selector if it's available. Which can be overwritten if set to `false`.
 
 | Default | Options |
@@ -132,7 +130,6 @@ fzf = true
 ```
 
 ## Plugins
-
 This section allows you to specify the installed plugins for mov-cli.
 
 List your plugins under the `[mov-cli.plugins]` by providing the plugin namespace and its corresponding package name.
@@ -143,7 +140,6 @@ test = "mov-cli-test"
 ```
 
 ## Scrapers
-
 Specify a default scraper for mov-cli, simplifying its usage with a straightforward command format: `mov-cli {query}`.
 
 | Default | Options |
@@ -156,7 +152,6 @@ default = "films"
 ```
 
 ## HTTP
-
 Force set custom HTTP headers for mov-cli to use. By default, mov-cli will use its own predefined set of headers. However, you can override these defaults.
 
 > [!WARNING]
@@ -166,7 +161,10 @@ Force set custom HTTP headers for mov-cli to use. By default, mov-cli will use i
 [mov-cli.http]
 headers = { User-Agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0" }
 ```
+
 ## Downloads
+> [!WARNING]
+> Some of this section is v4.4 **alpha 3** only!
 
 Specify a download location where media will be saved and if [yt-dlp](https://github.com/yt-dlp/yt-dlp) should be used when using `-d` flag
 
@@ -180,6 +178,9 @@ yt_dlp = true
 ```
 
 ## Quality
+> [!WARNING]
+> This is only available in v4.4 **alpha 3**!
+
 Specify a preferred resolution for media. mov-cli will prioritize media streams of that specified resolution.
 
 > [!NOTE]

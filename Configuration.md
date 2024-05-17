@@ -180,14 +180,31 @@ yt_dlp = true
 ```
 
 ## Quality
-
-Specify a preferred resolution for media. mov-cli will prioritize media streams of the specified resolution, provided the returned URL is in the m3u8 format.
+Specify a preferred resolution for media. mov-cli will prioritize media streams of that specified resolution.
 
 > [!NOTE]
-> This setting is applicable only when the returned URL is in the m3u8 format.
+> This setting is applicable only if the scraper supports it.
 
+| Default | Options |
+|----------|----------|
+| `auto` | "sd", "hd", "fhd", "qhd", ... |
+
+```toml
+[mov-cli]
+quality = "auto"
+```
+
+List of quality formats just for reference:
+
+| Format | Pixels (in height) |
+|----------|----------|
+| SD | 480p |
+| HD | 720p |
+| FHD | 1080p |
+| QHD | 2160p |
+
+You can also set the quality via resolution like so:
 ```toml
 [mov-cli.quality]
 resolution = 720
 ```
-

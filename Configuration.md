@@ -187,7 +187,7 @@ Specify a preferred resolution for media. mov-cli will prioritize media streams 
 
 | Default | Options |
 |----------|----------|
-| `auto` | "sd", "hd", "fhd", "qhd", ... |
+| `auto` | "auto", "sd", "hd", "fhd", "qhd", "2K", ... |
 
 ```toml
 [mov-cli]
@@ -201,9 +201,10 @@ List of quality formats just for reference:
 | SD | 480p |
 | HD | 720p |
 | FHD | 1080p |
-| QHD | 2160p |
+| QHD (2K) | 1440p |
+| UHD (4K) | 2160p |
 
-You can also set the quality via resolution like so:
+For resolution, you set it via the `resolution` key like so:
 ```toml
 [mov-cli.quality]
 resolution = 720

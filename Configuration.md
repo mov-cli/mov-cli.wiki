@@ -210,3 +210,21 @@ For resolution, you set it via the `resolution` key like so:
 [mov-cli.quality]
 resolution = 720
 ```
+
+## Environment Variables
+> [!WARNING]
+> This feature is only available in version 4.4 alpha3!
+
+Environment variables are used when plugins require settings such as login credentials. For example, the [mov-cli-media-server](https://github.com/mov-cli/mov-cli) plugin will utilize this.
+
+**Do not share the `.env` file with anyone.**
+
+To edit your .env file, use the following command:
+```sh
+mov-cli -e .env
+```
+
+Here is an example of how to use an environment variable:
+```env
+SECRET_INFORMATION = "you should keep this secret"
+```

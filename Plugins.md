@@ -75,3 +75,9 @@ def scrape(self, metadata: Metadata, episode: EpisodeSelector) -> Multi | Single
 
     print(f"Audio mode is '{audio_only}'!")
 ```
+
+# 📖 Plugin Guidelines
+
+## Naming
+- Third-party plugins are **<ins>prohibited</ins>** from using `mov-cli` in their names.
+- Third-party plugins may use **<ins>acronyms</ins>**, but **<ins>cannot include</ins>** `mov-cli` in their names.

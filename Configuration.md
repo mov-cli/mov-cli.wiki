@@ -224,7 +224,12 @@ To edit your .env file, use the following command:
 mov-cli -e .env
 ```
 
-Here is an example of how to use an environment variable:
+Here are some examples of how environment variables should be used:
 ```env
-SECRET_INFORMATION = "you should keep this secret"
+SECRET_INFORMATION = "you should keep this a secret"
+```
+
+```env
+USERNAME = "nyanuser2"
+PASSWORD = "i-L@vE-Cats-8443"
 ```

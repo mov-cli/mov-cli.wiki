@@ -233,3 +233,5 @@ SECRET_INFORMATION = "you should keep this a secret"
 USERNAME = "nyanuser2"
 PASSWORD = "i-L@vE-Cats-8443"
 ```
+
+Plugins should state in their readme whether they require you to add an environment variable.

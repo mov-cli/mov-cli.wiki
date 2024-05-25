@@ -1,5 +1,9 @@
 **To install mov-cli** on your system you require a few things, a python interpreter, a media player and the optional requirement fzf. These have been linked on the readme. The steps below will guide you step by step on installing these.
 
+> Third-party packages are available but they are ***third-party*** packages and some are currently ***experimental*** so if they break it's expected and we are not responsible unless it's our package (AUR package).
+> 
+> [![packaging_status](https://repology.org/badge/vertical-allrepos/mov-cli.svg?minversion=4.3.15)](https://repology.org/project/mov-cli/versions)
+
 # 🪟 Windows
 Watch this video because I ain't writing allat: https://youtu.be/Kj6e4dBkAcQ
 

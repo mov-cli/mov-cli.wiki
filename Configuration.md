@@ -167,6 +167,9 @@ headers = { User-Agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Ge
 ```
 
 ## HTTP Timeout
+> [!WARNING]
+> This is only available in v4.4 **alpha 4**!
+
 Experiencing timeout issues? With this config key you may adjust the default http timeout (in seconds).
 
 | Default | Options |

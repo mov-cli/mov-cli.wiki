@@ -151,15 +151,34 @@ Specify a default scraper for mov-cli, simplifying its usage with a straightforw
 default = "films"
 ```
 
-## HTTP
+## HTTP Headers
 Force set custom HTTP headers for mov-cli to use. By default, mov-cli will use its own predefined set of headers. However, you can override these defaults.
 
+| Default | Options |
+|----------|----------|
+| ``{ User-Agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0" }`` | [**Any HTTP Header**](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers) |
+
 > [!WARNING]
-> Don't mess with it if you don't know what you are doing!!!
+> Don't mess with it if you are not sure what you are doing! Editing this incorrectly will cause issues.
 
 ```toml
 [mov-cli.http]
 headers = { User-Agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0" }
+```
+
+## HTTP Timeout
+Experiencing timeout issues? With this config key you may adjust the default http timeout (in seconds).
+
+| Default | Options |
+|----------|----------|
+| ``15`` | **Any Number** |
+
+> [!WARNING]
+> Messing with this config can cause instability, besure to know what you are doing is correct.
+
+```toml
+[mov-cli.http]
+timeout = 15
 ```
 
 ## Downloads

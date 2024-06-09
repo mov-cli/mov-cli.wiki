@@ -169,7 +169,7 @@ mov-cli {query}
 
 Starting from mov-cli `v4.4` you are now able to override scraper namespaces and create new ones with full freedom.
 
-**Example:**
+**Example #1:**
 ```toml
 [mov-cli.scrapers]
 yt = "youtube.DEFAULT"
@@ -183,6 +183,7 @@ mov-cli -s yt nyan cat
 
 Here's a better example, let's say we want a youtube scraper for streaming music **audio only**; using scraper overrides you can theoretically create another scraper with the custom scraper options to stream audio only and in the meantime get rid of pesky shorts in the search.
 
+**Example #2:**
 ```toml
 [mov-cli.scrapers]
 yt-music = {namespace = "youtube.DEFAULT", options.audio = true, options.shorts = false }

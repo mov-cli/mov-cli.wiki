@@ -154,14 +154,51 @@ You can specify a default scraper to be automatically selected by utilizing the 
 
 ```toml
 [mov-cli.scrapers]
-default = "films"
+default = "youtube"
 ```
-Now calling mov-cli with a query but without the scraper option will search with our chosen scraper by default:
+Now calling mov-cli with a query but without the scraper cli arg, will search with our chosen scraper by default:
 ```sh
 mov-cli {query}
 ```
 
 <img width="450px" src="https://github.com/mov-cli/mov-cli/assets/66202304/3d91f6e9-57f6-41e9-839e-bfce4aa5acf0">
+
+### Namespace Overriding
+> [!WARNING]
+> This is only available in v4.4 **alpha 4**!
+
+Starting from mov-cli `v4.4` you are now able to override scraper namespaces and create new ones with full freedom.
+
+**Example:**
+```toml
+[mov-cli.scrapers]
+yt = "youtube.DEFAULT"
+
+[mov-cli.plugins]
+youtube = "mov-cli-youtube"
+```
+```sh
+mov-cli -s yt nyan cat
+```
+
+Here's a better example, let's say we want a youtube scraper for streaming music **audio only**; using scraper overrides you can theoretically create another scraper with the custom scraper options to stream audio only and in the meantime get rid of pesky shorts in the search.
+
+```toml
+[mov-cli.scrapers]
+yt-music = {namespace = "youtube.DEFAULT", options.audio = true, options.shorts = false }
+```
+```sh
+mov-cli -s yt-music 82 99 F.M macross 82-99
+```
+
+This format also works and does the exact same as the previous toml config:
+```toml
+[mov-cli.scrapers.yt-audio]
+namespace = "youtube.DEFAULT"
+
+options.audio = true
+options.shorts = false
+```
 
 ## HTTP Headers
 Force set custom HTTP headers for mov-cli to use. By default, mov-cli will use its own predefined set of headers. However, you can override these defaults.

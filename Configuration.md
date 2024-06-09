@@ -140,7 +140,13 @@ test = "mov-cli-test"
 ```
 
 ## Scrapers
-Specify a default scraper for mov-cli, simplifying its usage with a straightforward command format: `mov-cli {query}`.
+A lot can be accomplished with the `scrapers` key, including:
+- [Setting the default scraper.](#default-scraper)
+- Overriding and creating new scraper namespaces.
+- Defining custom scraper options.
+
+### Default Scraper
+You can specify a default scraper to be automatically selected by utilizing the `default` key under scrapers like the example below.
 
 | Default | Options |
 |----------|----------|
@@ -150,6 +156,12 @@ Specify a default scraper for mov-cli, simplifying its usage with a straightforw
 [mov-cli.scrapers]
 default = "films"
 ```
+Now calling mov-cli with a query but without the scraper option will search with our chosen scraper by default:
+```sh
+mov-cli {query}
+```
+
+<img width="450px" src="https://github.com/mov-cli/mov-cli/assets/66202304/3d91f6e9-57f6-41e9-839e-bfce4aa5acf0">
 
 ## HTTP Headers
 Force set custom HTTP headers for mov-cli to use. By default, mov-cli will use its own predefined set of headers. However, you can override these defaults.

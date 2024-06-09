@@ -142,8 +142,8 @@ test = "mov-cli-test"
 ## Scrapers
 A lot can be accomplished with the `scrapers` key, including:
 - [Setting the default scraper.](#default-scraper)
-- Overriding and creating new scraper namespaces.
-- Defining custom scraper options.
+- [Overriding and creating new scraper namespaces.](#namespace-overriding)
+- [Defining custom scraper options.](#namespace-overriding)
 
 ### Default Scraper
 You can specify a default scraper to be automatically selected by utilizing the `default` key under scrapers like the example below.

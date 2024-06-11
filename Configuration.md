@@ -117,6 +117,18 @@ This section allows you to specify whether the update checker should be skipped 
 skip_update_checker = false
 ```
 
+## Hide IP
+This section allows you to specify whether mov-cli should **try** to hide ip's in print statements.
+
+| Default | Options |
+|----------|----------|
+| `true` | "false", "true" |
+
+```toml
+[mov-cli]
+hide_ip = true
+```
+
 ## Fzf
 This section allows you to specify whether mov-cli should utilize fzf for the media selection interface. By default, mov-cli will use fzf for the media selector if it's available. Which can be overwritten if set to `false`.
 
@@ -127,6 +139,66 @@ This section allows you to specify whether mov-cli should utilize fzf for the me
 ```toml
 [mov-cli.ui]
 fzf = true
+```
+
+## Limit
+With the ``limit`` key set to a specific number, mov-cli will limit the number of results returned.
+
+| Default | Options |
+|----------|----------|
+| ``20`` | **Anything** |
+
+```toml
+[mov-cli.ui]
+limit = 20
+```
+
+> CLI Options:
+> ```
+> mov-cli --limit 10
+> ```
+
+## Preview
+This section allows you to specify whether if you want previews to be shown.
+
+> Requirement: [chafa](https://github.com/hpjansson/chafa) or [kitty](https://sw.kovidgoyal.net/kitty/).
+
+> [!NOTE]
+> Available only on **Linux**.
+
+| Default | Options |
+|----------|----------|
+| ``false`` | "true", "false" |
+
+```toml
+[mov-cli.ui]
+preview = false
+```
+
+## Watch Options
+This section allows you to specify whether you want watch options to be shown.
+
+| Default | Options |
+|----------|----------|
+| ``true`` | "true", "false" |
+
+```toml
+[mov-cli.ui]
+watch_options = true
+```
+
+## Display Quality
+This section allows you to specify whether mov-cli should print the quality.
+
+> Requirement: [ffprobe](https://ffmpeg.org/)
+
+| Default | Options |
+|----------|----------|
+| ``false`` | "true", "false" |
+
+```toml
+[mov-cli.ui]
+display_quality = false
 ```
 
 ## Plugins
@@ -234,21 +306,6 @@ Experiencing timeout issues? With this config key you may adjust the default htt
 timeout = 15
 ```
 
-## Downloads
-> [!WARNING]
-> Some of this section is v4.4 **alpha 3** only!
-
-Specify a download location where media will be saved and if [yt-dlp](https://github.com/yt-dlp/yt-dlp) should be used when using `-d` flag
-
-> [!NOTE]
-> Please use forward slashes (/) instead of backslashes (\\) in the file path.
-
-```toml
-[mov-cli.downloads]
-save_path = "~/Downloads"
-yt_dlp = true
-```
-
 ## Quality
 > [!WARNING]
 > This is only available in v4.4 **alpha 3**!
@@ -283,6 +340,30 @@ For resolution, you set it via the `resolution` key like so:
 resolution = 720
 ```
 
+## Downloads
+> [!WARNING]
+> Some of this section is v4.4 **alpha 3** only!
+
+Specify a download location where media will be saved and if [yt-dlp](https://github.com/yt-dlp/yt-dlp) should be used when using `-d` flag
+
+> [!NOTE]
+> Please use forward slashes (/) instead of backslashes (\\) in the file path.
+
+```toml
+[mov-cli.downloads]
+save_path = "~/Downloads"
+yt_dlp = true
+```
+
+## Subtitles
+Specify a language for which the scraper should try to get subtitles.
+
+See this page for your language code: [List of ISO 639 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes)
+
+```toml
+[mov-cli.subtitles]
+language = "en"
+```
 ## Environment Variables
 > [!WARNING]
 > This feature is only available in version 4.4 alpha3!

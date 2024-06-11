@@ -61,7 +61,7 @@ player = "mpv"
 > ```
 
 ## Debug
-With the ``debug`` key set to true mov-cli will log a lot more details to the console. This is very useful when reporting bugs.
+With the ``debug`` key set mov-cli will log a lot more details to the console. This is very useful when reporting bugs.
 
 | Default | Options |
 |----------|----------|
@@ -70,6 +70,19 @@ With the ``debug`` key set to true mov-cli will log a lot more details to the co
 ```toml
 [mov-cli]
 debug = false
+```
+
+### Player
+mov-cli allows you also to enable to debug the player.
+
+| Default | Options |
+|----------|----------|
+| ``false`` | "true", "false" |
+
+```toml
+[mov-cli.debug]
+global = false
+player = false
 ```
 
 > CLI Options:

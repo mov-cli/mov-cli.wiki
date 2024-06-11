@@ -217,6 +217,8 @@ This section allows you to specify whether mov-cli should print the quality.
 
 > Requirement: [ffprobe](https://ffmpeg.org/)
 
+<img width="600px" src="https://github.com/mov-cli/mov-cli/assets/66202304/68705e08-a03e-48be-98bf-76e61417df15">
+
 | Default | Options |
 |----------|----------|
 | ``false`` | "true", "false" |

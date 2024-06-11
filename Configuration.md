@@ -138,7 +138,10 @@ skip_update_checker = false
 ```
 
 ## Hide IP
-This section allows you to specify whether mov-cli should **try** to hide ip's in print statements.
+This section allows you to specify whether mov-cli should **try** to hide IP's during debug logs. 
+
+> ![NOTE]
+> Third-party plugins can still log whatever they want however.
 
 | Default | Options |
 |----------|----------|
@@ -197,6 +200,8 @@ preview = false
 
 ## Watch Options
 This section allows you to specify whether you want watch options to be shown.
+
+<img width="600px" src="https://github.com/mov-cli/mov-cli/assets/66202304/03768bd3-c362-4860-9d1a-3201c114cbec">
 
 | Default | Options |
 |----------|----------|

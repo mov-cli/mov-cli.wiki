@@ -72,8 +72,13 @@ With the ``debug`` key set mov-cli will log a lot more details to the console. T
 debug = false
 ```
 
-### Player
-mov-cli allows you also to enable to debug the player.
+> CLI Options:
+> ```
+> mov-cli  --debug
+> ```
+
+### Debug Player
+In mov-cli enabling debug mode still silents the player's output, to avoid this an extra config key under ``[mov-cli.debug]`` been created.
 
 | Default | Options |
 |----------|----------|
@@ -84,10 +89,13 @@ mov-cli allows you also to enable to debug the player.
 player = false
 ```
 
-> CLI Options:
-> ```
-> mov-cli  --debug
-> ```
+As `debug` is no longer an available key, to enable normal debugging alongside player debugging too you can use the above in conjuction with the `global` key like so:
+
+```toml
+[mov-cli.debug]
+global = true
+player = true
+```
 
 ## Parser
 Force set's the parser [beautifulsoup](https://pypi.org/project/beautifulsoup4/) should use. Defaults to `lxml` if it's available as it's faster, otherwise it defaults to `html.parser`.

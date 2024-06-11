@@ -138,6 +138,9 @@ skip_update_checker = false
 ```
 
 ## Hide IP
+> [!WARNING]
+> This is only available in **v4.4**!
+
 This section allows you to specify whether mov-cli should **try** to hide IP's during debug logs. 
 
 > [!NOTE]
@@ -182,6 +185,9 @@ limit = 20
 > ```
 
 ## Preview
+> [!WARNING]
+> This is only available in **v4.4**!
+
 > [!NOTE]
 > Available only on **Linux**.
 
@@ -200,6 +206,11 @@ This section allows you to toggle whether fzf's preview (image preview, etc) sho
 preview = false
 ```
 
+> CLI Options:
+> ```
+> mov-cli --preview
+> ```
+
 ## Watch Options
 This section allows you to specify whether you want watch options to be shown.
 
@@ -215,6 +226,9 @@ watch_options = true
 ```
 
 ## Display Quality
+> [!WARNING]
+> This is only available in **v4.4**!
+
 This section allows you to specify whether mov-cli should print the quality.
 
 > Requirement: [ffprobe](https://ffmpeg.org/)
@@ -241,6 +255,9 @@ test = "mov-cli-test"
 ```
 
 ## Scrapers
+> [!WARNING]
+> Partially available only in **v4.4**!
+
 A lot can be accomplished with the `scrapers` key, including:
 - [Setting the default scraper.](#default-scraper)
 - [Overriding and creating new scraper namespaces.](#namespace-overriding)
@@ -319,7 +336,7 @@ headers = { User-Agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Ge
 
 ## HTTP Timeout
 > [!WARNING]
-> This is only available in v4.4 **alpha 4**!
+> This is only available in **v4.4**!
 
 Experiencing timeout issues? With this config key you may adjust the default http timeout (in seconds).
 
@@ -337,7 +354,7 @@ timeout = 15
 
 ## Quality
 > [!WARNING]
-> This is only available in v4.4 **alpha 3**!
+> This is only available in **v4.4**!
 
 Specify a preferred resolution for media. mov-cli will prioritize media streams of that specified resolution.
 
@@ -371,7 +388,7 @@ resolution = 720
 
 ## Downloads
 > [!WARNING]
-> Some of this section is v4.4 **alpha 3** only!
+> Some of this section is only available in **v4.4**!
 
 Specify a download location where media will be saved and if [yt-dlp](https://github.com/yt-dlp/yt-dlp) should be used when using `-d` flag
 
@@ -395,7 +412,7 @@ language = "en"
 ```
 ## Environment Variables
 > [!WARNING]
-> This feature is only available in version 4.4 alpha3!
+> This is only available in **v4.4**!
 
 Environment variables are used when plugins require settings such as login credentials. For example, the [mov-cli-media-server](https://github.com/mov-cli/mov-cli) plugin will utilize this.
 

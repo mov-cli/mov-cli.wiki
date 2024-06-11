@@ -189,7 +189,7 @@ This section allows you to toggle whether fzf's preview (image preview, etc) sho
 
 > Requirement: [chafa](https://github.com/hpjansson/chafa) or [kitty](https://sw.kovidgoyal.net/kitty/).
 
-<video src="https://github.com/mov-cli/mov-cli/assets/66202304/dcb55d93-e5e1-47b6-99e6-3dae8a29f910">
+[!showcase video](https://github.com/mov-cli/mov-cli/assets/66202304/dcb55d93-e5e1-47b6-99e6-3dae8a29f910)
 
 | Default | Options |
 |----------|----------|

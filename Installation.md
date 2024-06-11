@@ -92,6 +92,13 @@ pipx inject mov-cli {package_name}
 
 Then that's all, have a nice day. 🌈
 
+# Arch Linux
+Installing mov-cli on Arch is very simple with the help of an AUR helper. We'll use yay for this example.
+
+```
+yay -S mov-cli
+```
+
 # 🤖 Android (via [Termux](https://termux.dev/en/))
 
 To begin, install [Termux](https://termux.dev/en/) and [mpv](https://play.google.com/store/apps/details?id=is.xyz.mpv) onto your Phone.

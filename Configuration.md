@@ -140,7 +140,7 @@ skip_update_checker = false
 ## Hide IP
 This section allows you to specify whether mov-cli should **try** to hide IP's during debug logs. 
 
-> ![NOTE]
+> [!NOTE]
 > Third-party plugins can still log whatever they want however.
 
 | Default | Options |

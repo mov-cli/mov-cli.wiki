@@ -81,7 +81,6 @@ mov-cli allows you also to enable to debug the player.
 
 ```toml
 [mov-cli.debug]
-global = false
 player = false
 ```
 

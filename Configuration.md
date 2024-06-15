@@ -60,6 +60,28 @@ player = "mpv"
 > mov-cli -p vlc chuunibyou demo take on me
 > ```
 
+## Player Args
+Since mov-cli `v4.4` we've added the ability to override and set your own player arguments.
+
+| Default | Options |
+|----------|----------|
+| ``[]`` | **Anything** |
+
+```toml
+[mov-cli.player]
+args = []
+```
+
+For example let's say I want mpv to stream my content directly to the terminal using the kitty protocol. This is how we would achieve that:
+```toml
+[mov-cli.player]
+binary = "mpv"
+args = [
+    "--vo=kitty"
+]
+args_override = true # This will remove the predefined args that mov-cli sets completely override them with your args.
+```
+
 ## Debug
 With the ``debug`` key set mov-cli will log a lot more details to the console. This is very useful when reporting bugs.
 

@@ -60,7 +60,7 @@ player = "mpv"
 > mov-cli -p vlc chuunibyou demo take on me
 > ```
 
-## Player Args
+### Player Args
 Since mov-cli `v4.4` we've added the ability to override and set your own player arguments.
 
 | Default | Options |

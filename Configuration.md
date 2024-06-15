@@ -96,7 +96,7 @@ debug = false
 
 > CLI Options:
 > ```
-> mov-cli  --debug
+> mov-cli --debug
 > ```
 
 ### Debug Player

@@ -62,6 +62,9 @@ player = "mpv"
 > ```
 
 ### Player Args
+> [!WARNING]
+> This is only available in **v4.4**!
+
 Since mov-cli `v4.4` we've added the ability to override and set your own player arguments.
 
 | Default | Options |
@@ -101,6 +104,9 @@ debug = false
 > ```
 
 ### Debug Player
+> [!WARNING]
+> This is only available in **v4.4**!
+
 In mov-cli enabling debug mode still silents the player's output, to avoid this an extra config key under ``[mov-cli.debug]`` been created.
 
 | Default | Options |

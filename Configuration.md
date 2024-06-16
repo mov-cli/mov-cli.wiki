@@ -1,8 +1,9 @@
 <div align="center">
 
-  <img width="800px" src="https://github.com/mov-cli/mov-cli/assets/132799819/ccec716b-8882-4fbe-b96e-29a24457da2e">
+  <img width="800px" src="https://github.com/mov-cli/mov-cli/assets/132799819/39b2b3a2-e550-4fb7-8970-12eb3f289455">
 
 </div>
+
 
 # Introduction
 For persistent configuration, we have a ``config.toml`` file located at the following locations:

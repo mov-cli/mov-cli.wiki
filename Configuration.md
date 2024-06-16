@@ -443,7 +443,7 @@ language = "en"
 > [!WARNING]
 > This is only available in **v4.4**!
 
-Environment variables are used when plugins require settings such as login credentials. For example, the [mov-cli-media-server](https://github.com/mov-cli/mov-cli) plugin will utilize this.
+Environment variables are used when plugins require settings such as login credentials. For example, the [mov-cli-jellyplex](https://github.com/mov-cli/mov-cli-jellyplex) plugin will utilize this.
 
 **Do not share the `.env` file with anyone.**
 

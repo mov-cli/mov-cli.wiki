@@ -15,7 +15,7 @@ For persistent configuration, we have a ``config.toml`` file located at the foll
 
 | OS | Config Path |
 |----------|----------|
-| iOS | ``~/Library/mov-cli/config.toml`` |
+| iOS | ``~/.config/mov-cli/config.toml`` |
 | Linux | ``~/.config/mov-cli/config.toml`` |
 | Android | ``~/.config/mov-cli/config.toml`` |
 | Windows | ``%LocalAppData%\mov-cli\config.toml`` |

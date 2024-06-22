@@ -58,7 +58,9 @@ mov-cli -s nas abc
 ```
 
 # 🌠 How to create a Plugin.
-*coming soon :tm:*
+https://www.youtube.com/watch?v=2I84JHQRTfQ
+
+Markdown version: _coming soon ™_
 
 # ✨ Features
 

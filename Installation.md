@@ -5,7 +5,28 @@
 > [![packaging_status](https://repology.org/badge/vertical-allrepos/mov-cli.svg?minversion=4.3.15)](https://repology.org/project/mov-cli/versions)
 
 # 🪟 Windows
-Watch this video because I ain't writing allat: https://youtu.be/Kj6e4dBkAcQ
+If you prefer a video tutorial, watch this [YouTube guide](https://youtu.be/Kj6e4dBkAcQ).
+
+> [!NOTE]
+> Ensure you have [scoop](https://scoop.sh/) installed on your system before proceeding.
+
+1. Install the prerequisites.
+
+Open your terminal and run the following commands:
+```sh
+scoop install git python
+scoop bucket add extras
+scoop install mpv fzf
+```
+
+2. Install mov-cli.
+
+Use pip to install mov-cli:
+```sh
+pip install mov-cli -U
+```
+
+3. Then [install a plugin](https://github.com/mov-cli/mov-cli/wiki/Plugins#%EF%B8%8F-how-to-install-plugins) of your choice.
 
 # 🐧 Linux
 Installing mov-cli v4 on Linux is quite simple but not as straightforward at the moment on all distros and we currently do not offer distro packages. I'm going to assume you know a bit about your system or particular distro.

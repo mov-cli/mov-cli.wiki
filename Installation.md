@@ -2,7 +2,7 @@
 
 > Third-party packages are available but they are ***third-party*** packages and some are currently ***experimental*** so if they break it's expected and we are not responsible unless it's our package (AUR package).
 > 
-> [![packaging_status](https://repology.org/badge/vertical-allrepos/mov-cli.svg?minversion=4.3.15)](https://repology.org/project/mov-cli/versions)
+> [![packaging_status](https://repology.org/badge/vertical-allrepos/mov-cli.svg?minversion=4.4.3)](https://repology.org/project/mov-cli/versions)
 
 # 🪟 Windows
 If you prefer a video tutorial, watch this [YouTube guide](https://youtu.be/Kj6e4dBkAcQ).

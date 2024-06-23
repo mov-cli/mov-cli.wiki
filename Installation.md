@@ -120,6 +120,31 @@ Installing mov-cli on Arch is very simple with the help of an AUR helper. We'll 
 yay -S mov-cli
 ```
 
+# 🍎 MacOS
+
+> [!WARNING]
+> This guide may not be correct.
+
+> [!NOTE]
+> Ensure you have [homebrew](https://brew.sh/) installed on your system before proceeding.
+
+1. Install the prerequisites.
+
+Open your terminal and run the following commands:
+```sh
+brew install python fzf
+brew install --cask iina
+```
+
+2. Install mov-cli.
+
+Use pip to install mov-cli:
+```sh
+pip install mov-cli -U
+```
+
+3. Then [install a plugin](https://github.com/mov-cli/mov-cli/wiki/Plugins#%EF%B8%8F-how-to-install-plugins) of your choice.
+
 # 🤖 Android (via [Termux](https://termux.dev/en/))
 
 To begin, install [Termux](https://termux.dev/en/) and [mpv](https://play.google.com/store/apps/details?id=is.xyz.mpv) onto your Phone.

@@ -122,9 +122,6 @@ yay -S mov-cli
 
 # 🍎 MacOS
 
-> [!WARNING]
-> This guide may not be correct.
-
 > [!NOTE]
 > Ensure you have [homebrew](https://brew.sh/) installed on your system before proceeding.
 
@@ -132,18 +129,42 @@ yay -S mov-cli
 
 Open your terminal and run the following commands:
 ```sh
-brew install python fzf
+brew install python fzf pipx
+```
+
+2. Install mov-cli
+Use pipx to install mov-cli:
+```sh
+pipx install mov-cli
+```
+> [!NOTE]
+> Now **remember** because this is key. Wherever we mention pip in the wiki, **in your case** this means your **variation** of pip.
+
+3. Choose and install a media player.
+iina is one media player you can use that has great support over many Macintosh devices and generally recommended by the community. It is mpv under the hood. However you may use vanilla mpv if you want.
+
+### iina
+```sh
 brew install --cask iina
 ```
-
-2. Install mov-cli.
-
-Use pip to install mov-cli:
+Then be sure to set iina as you default player.
 ```sh
-pip install mov-cli -U
+mov-cli -e
+```
+```toml
+[mov-cli]
+player = "iina"
 ```
 
-3. Then [install a plugin](https://github.com/mov-cli/mov-cli/wiki/Plugins#%EF%B8%8F-how-to-install-plugins) of your choice.
+### mpv
+To use mpv, you may need to install it from [macports](https://ports.macports.org/port/mpv/). mov-cli should default to mpv so you won't need to tinker with the config.
+
+4. Now [find a plugin](https://github.com/topics/mov-cli-plugin) of your chose and install it with pipx using the `inject` sub command like so:
+```sh
+pipx inject mov-cli {package_name}
+```
+> [!NOTE]
+> Also with a tool like pipx remember to use ``pipx upgrade <package> --include-injected`` when updating mov-cli so it also updates your plugins. ✨
 
 # 🤖 Android (via [Termux](https://termux.dev/en/))
 

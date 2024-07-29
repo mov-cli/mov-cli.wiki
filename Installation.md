@@ -143,7 +143,7 @@ pipx install mov-cli
 3. Choose and install a media player.
 iina is one media player you can use that has great support over many Macintosh devices and generally recommended by the community. It is mpv under the hood. However you may use vanilla mpv if you want.
 
-### iina
+### iina player
 ```sh
 brew install --cask iina
 ```
@@ -156,7 +156,7 @@ mov-cli -e
 player = "iina"
 ```
 
-### mpv
+### mpv player
 To use mpv, you may need to install it from [macports](https://ports.macports.org/port/mpv/). mov-cli should default to mpv so you won't need to tinker with the config.
 
 4. Now [find a plugin](https://github.com/topics/mov-cli-plugin) of your chose and install it with pipx using the `inject` sub command like so:

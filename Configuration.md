@@ -228,11 +228,11 @@ This section allows you to toggle whether fzf's preview (image preview, etc) sho
 
 | Default | Options |
 |----------|----------|
-| ``false`` | "true", "false" |
+| ``true`` | "true", "false" |
 
 ```toml
 [mov-cli.ui]
-preview = false
+preview = true
 ```
 
 > CLI Options:

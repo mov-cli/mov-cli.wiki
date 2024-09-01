@@ -5,7 +5,7 @@
 1. Find a plugin.
 You can find **third-party** plugins over here: https://github.com/topics/mov-cli-plugin
 
-2. Install it's python package with pip.
+2. Install it's python package with pip [*or your package manager*](#-installing-plugins-in-the-correct-environment).
 ```sh
 pip install {package_name}
 ```
@@ -56,6 +56,12 @@ mov-cli -s nas.plex abc
 ```sh
 mov-cli -s nas abc
 ```
+
+# 🔎 Installing plugins in the correct environment.
+If you're reading this you've probably been having difficulty installing plugins for mov-cli. We are aware that this is sometimes a confusing task hence [this issue](https://github.com/mov-cli/mov-cli/issues/349). Anyways this section is designed to hopefully help you.
+
+## Use the correct package manager.
+> _Section will be completed soon..._
 
 # 🌠 How to create a Plugin.
 https://www.youtube.com/watch?v=2I84JHQRTfQ

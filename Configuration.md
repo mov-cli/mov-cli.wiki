@@ -62,9 +62,6 @@ player = "mpv"
 > ```
 
 ### Player Args
-> [!WARNING]
-> This is only available in **v4.4**!
-
 Since mov-cli `v4.4` we've added the ability to override and set your own player arguments.
 
 | Default | Options |
@@ -104,9 +101,6 @@ debug = false
 > ```
 
 ### Debug Player
-> [!WARNING]
-> This is only available in **v4.4**!
-
 In mov-cli enabling debug mode still silents the player's output, to avoid this an extra config key under ``[mov-cli.debug]`` been created.
 
 | Default | Options |
@@ -118,12 +112,35 @@ In mov-cli enabling debug mode still silents the player's output, to avoid this 
 player = false
 ```
 
-As `debug` is no longer an available key, to enable normal debugging alongside player debugging too you can use the above in conjuction with the `global` key like so:
+As `debug` is no longer an available key, to enable normal debugging alongside player debugging too you can use the above in conjunction with the `global` key like so:
 
 ```toml
 [mov-cli.debug]
 global = true
 player = true
+```
+
+### Deprecation Warnings
+In `v4.5` we introduced deprecation warnings to warn users and plugin developers of future of breakage. This is enabled by default to raise as much awareness of up and coming breaking changes but most users wouldn't loose out on anything from disabling this. Just keep your plugins up to date.
+
+> [!WARNING]
+> Only available in **v4.5**!
+
+| Default | Options |
+|----------|----------|
+| ``true`` | "true", "false" |
+
+```toml
+[mov-cli.debug]
+deprecation_warnings = true
+```
+
+In conjunction with the rest of the debug key / field.
+```toml
+[mov-cli.debug]
+global = false
+player = false
+deprecation_warnings = true
 ```
 
 ## Parser

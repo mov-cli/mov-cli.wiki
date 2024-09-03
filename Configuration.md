@@ -121,7 +121,7 @@ player = true
 ```
 
 ### Deprecation Warnings
-In `v4.5` we introduced deprecation warnings to warn users and plugin developers of future of breakage. This is enabled by default to raise as much awareness of up and coming breaking changes but most users wouldn't loose out on anything from disabling this. Just keep your plugins up to date.
+In `v4.5` we introduced deprecation warnings to warn users and plugin developers of future of breakage. This is enabled by default to raise as much awareness as possible of up and coming breaking changes but most users wouldn't loose out on anything from disabling this. Just keep your plugins up to date.
 
 > [!WARNING]
 > Only available in **v4.5**!
